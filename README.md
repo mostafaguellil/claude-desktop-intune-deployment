@@ -9,7 +9,7 @@ An operational project for packaging and deploying Claude Desktop for Windows x6
 - `prepare-win32-package.md`: source preparation and Win32 packaging procedure.
 - `deploy-into-intune.md`: application creation, program configuration, requirements, detection and assignment.
 - `verify-deployment.md`: installation status, troubleshooting and deployment checklist.
-- `images/`: deployment screenshots (to be added).
+- `images/`: original deployment screenshots.
 
 ## Quick start
 
@@ -30,6 +30,10 @@ The vendor MSIX, Microsoft Win32 Content Prep Tool and generated `.intunewin` pa
 ## Deployment result
 
 The October 12, 2026 project guide records 58 targeted devices: 56 installed, 0 not installed, 0 failed, 0 pending and 2 not applicable. This is a point-in-time result, not a live report.
+
+<img width="800" alt="Intune Claude Desktop overview showing 56 installed devices and two not applicable" src="images/intune-install-status.png">
+<br>
+<sub><strong>Figure 1.</strong> Observed installation status in Microsoft Intune.</sub>
 
 ## Scope and limitations
 

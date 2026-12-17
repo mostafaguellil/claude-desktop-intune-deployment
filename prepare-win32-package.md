@@ -38,6 +38,10 @@ C:\IntuneApps
 | Output folder | `C:\IntuneApps\Claude\Output` |
 | Catalog folder | `N` |
 
+<img width="800" alt="Win32 Content Prep Tool packaging the Claude source folder" src="images/package-preparation.png">
+<br>
+<sub><strong>Figure 1.</strong> Creating the Install-Claude.intunewin package with the Microsoft Win32 Content Prep Tool.</sub>
+
 6. Confirm that `Install-Claude.intunewin` is present in the Output folder after packaging completes.
 7. Continue with the [Intune deployment procedure](deploy-into-intune.md).
 

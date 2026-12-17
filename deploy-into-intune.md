@@ -17,6 +17,10 @@ Create a required Win32 application that provisions Claude Desktop in the system
 2. Select **Windows app (Win32)**.
 3. Select `Install-Claude.intunewin` from the Output folder and confirm the upload.
 
+<img width="800" alt="Intune app package selection with Install-Claude.intunewin" src="images/intune-package-upload.png">
+<br>
+<sub><strong>Figure 1.</strong> Selecting the Win32 application package.</sub>
+
 4. Enter the application information:
 
 | Field | Value |
@@ -54,6 +58,10 @@ powershell.exe -ExecutionPolicy Bypass -Command "Get-AppxProvisionedPackage -Onl
 | Device restart behavior | No specific action |
 | Return codes | 0 and 1707 success; 3010 soft reboot; 1641 hard reboot; 1618 retry |
 
+<img width="800" alt="Intune program commands and system installation behavior" src="images/intune-program.png">
+<br>
+<sub><strong>Figure 2.</strong> Program commands, installation behavior and return codes.</sub>
+
 > The reference uninstall command removes provisioning, not necessarily registrations for existing users. Validate the package match and uninstall behavior on a pilot device.
 
 ### Step 3 – Configure requirements
@@ -65,6 +73,10 @@ powershell.exe -ExecutionPolicy Bypass -Command "Get-AppxProvisionedPackage -Onl
 | Minimum operating system | Windows 10 22H2 |
 | Disk space, memory, logical processors, CPU speed | Not specified |
 
+<img width="800" alt="Intune x64 architecture and operating system requirements" src="images/intune-requirements.png">
+<br>
+<sub><strong>Figure 3.</strong> Operating system and architecture requirements.</sub>
+
 ### Step 4 – Configure detection
 
 Select **Use a custom detection script** and upload `Detect-Claude.ps1` directly.
@@ -74,6 +86,10 @@ Select **Use a custom detection script** and upload `Detect-Claude.ps1` directly
 | Rules format | Use a custom detection script |
 | Run script as a 32-bit process on 64-bit clients | No |
 | Enforce script signature check and run script silently | No |
+
+<img width="800" alt="Intune detection configuration showing Detect-Claude.ps1" src="images/intune-detection.png">
+<br>
+<sub><strong>Figure 4.</strong> Uploading the custom detection script.</sub>
 
 ### Step 5 – Dependencies and supersedence
 

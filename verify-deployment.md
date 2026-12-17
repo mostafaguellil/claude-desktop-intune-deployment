@@ -28,6 +28,10 @@ Monitor installation status, review detection and investigate failed deployments
 | Pending | 0 |
 | Not applicable | 2 |
 
+<img width="800" alt="Claude Desktop application overview with 58 targeted devices" src="images/intune-install-status.png">
+<br>
+<sub><strong>Figure 1.</strong> Claude Desktop installation status in Microsoft Intune.</sub>
+
 The reference report records this point-in-time result; it may change as devices synchronize. The two not-applicable devices are not identified in the guide, and their cause should be investigated rather than assumed.
 
 ## Troubleshooting
